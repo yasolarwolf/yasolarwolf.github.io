@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Junior QA Automation Engineer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="profile-header">
+    <img src="photo_Nina_A.jpg" alt="Profilfoto" class="avatar">
+    <h1>Nina Aseeva</h1>
+    <h2><p class="role">Junior QA Automation Engineer</p></h2>
+
+
+    <nav class="links">
+      <a href="https://github.com/yasolarwolf" target="_blank">GitHub</a>
+    </nav>
+  </header>
+
+  
+  <main class="container">
+
+    <section id="about" class="card">
+      <h2>Über mich</h2>
+      <p>
+        QA Automation Engineer mit Fokus auf zuverlässige Testautomatisierung für REST-APIs, Web-Anwendungen und SQL-Datenbanken. Schwerpunkt liegt auf dem Aufbau wartbarer Test-Frameworks mit Python, Pytest und Playwright – gestützt auf strukturierte Testdesign-Methodik nach ISTQB und reproduzierbare Ausführung in Docker.
+      </p>
+    </section>
+
+    
+    <section id="skills" class="card">
+      <h2>Tech Stack</h2>
+      <ul class="tags">
+        <li>Python</li>
+        <li>Playwright</li>
+        <li>Pytest</li>
+        <li>REST API</li>
+        <li>Pydantic</li>
+        <li>SQL</li>
+        <li>Docker</li>
+        <li>Git</li>
+      </ul>
+    </section>
+    
+    <section id="skills" class="card">
+      <h2>Methodik</h2>
+      <ul class="tags">
+        <li>Testdesign (ISTQB)</li>
+        <li> Agile / Scrum</li>
+        <li>Defect &amp; Test Management</li>
+      </ul>
+    </section>
+
+    
+    <section id="projects">
+      <h2>Projekte</h2>
+
+      
+      <article class="card project-card" data-testid="project-api">
+        <h3>1. Bug-Tracker & SQLite-Datenvalidierung mit Pytest</h3>
+        <p>
+          Python-Anwendung zur Verwaltung von Fehlerberichten (CRUD, Suche, Prioritäten/Status und Kennzahlen-Dashboard) mit SQLite-Persistenz und JSON-Import. Absicherung der Modell- und Datenbanklogik durch isolierte Pytest-Tests (tmp_path, capsys) sowie CI via GitHub Actions.
+        </p>
+        <p class="stack-line"><strong>Stack:</strong> Python, SQLite, Pytest, GitHub Actions</p>
+        <a href="https://github.com/yasolarwolf/python-cli-bug-tracker" target="_blank">Code auf GitHub ansehen →</a>
+      </article>
+
+     
+      <article class="card project-card" data-testid="project-ui">
+        <h3>2. REST API Testautomatisierung mit Schema-Validierung</h3>
+        <p>
+          Automatisierte API-Tests für CRUD-Workflows (/posts, /users) mit zentralem API-Client, Request/Response-Logging und Pydantic-Schema-Validierung. Inklusive Parametrisierung, Negativfällen und Allure-Reporting.
+        </p>
+        <p class="stack-line"><strong>Stack:</strong> Python, Requests, Pytest, Pydantic, Allure</p>
+        <a href="https://github.com/yasolarwolf/python-api-automation" target="_blank">Code auf GitHub ansehen →</a>
+      </article>
+
+     
+      <article class="card project-card" data-testid="project-sql">
+        <h3>3. End-to-End UI Testing für E-Commerce-Workflows</h3>
+        <p>
+          Automatisierte Browser-Tests mit Playwright für Login, Produktkatalog, Warenkorb und Checkout nach dem Page-Object-Pattern. Inklusive Testreporting mit Allure und automatisierter Ausführung über GitHub Actions.
+        </p>
+        <p class="stack-line"><strong>Stack:</strong> Python, Playwright, Pytest, Allure, GitHub Actions</p>
+        <a href="https://github.com/yasolarwolf/playwright-python-automation" target="_blank">Code auf GitHub ansehen →</a>
+      </article>
+
+    </section>
+
+  </main>
+
+  
+  <footer class="footer">
+    <p>© 2026 Nina Aseeva · Strausberg</p>
+  </footer>
+
+</body>
+</html>
